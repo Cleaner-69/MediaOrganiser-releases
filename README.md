@@ -1,6 +1,6 @@
 # Media Organiser
 
-Media Organiser tidies a folder of films and TV episodes into a neat library, with the names that Plex,
+Media Organiser tidies a folder of films, TV episodes and music into a neat library, with the names that Plex,
 Jellyfin, Emby and Kodi understand straight away.
 
 For example, `Avatar.2009.1080p.BluRay.x264.mkv` in your downloads becomes
@@ -42,7 +42,7 @@ Keep MediaOrganiser.exe in the folder you unzipped it to. Its settings belong to
 
 - Each new version is listed under **Releases**, newest at the top, with a short note of what changed.
 - The app updates itself: once a day it looks here for a newer version and asks you before installing it.
-  It checks that the download really comes from Ernst, keeps your settings and choices, and restarts.
+  It checks that the download is genuine, keeps your settings and choices, and restarts.
   **Settings > Check for updates** looks straight away; **Settings > What's new** shows what changed.
 - Updating by hand works too: download the new zip and unzip it into the **same folder**, replacing the old
   MediaOrganiser.exe. (Beta 3 and older cannot update themselves - update those once by hand.)
@@ -61,14 +61,18 @@ opens with a few simple questions (you need a free GitHub account to post):
 
 You can also see what others have already reported under [Issues](../../issues)
 (on a phone it may be under **More** at the top of the page).
-Or simply tell Ernst - a message or an email is just as good.
 
 Everything posted under Issues can be seen by anyone, so please do not include personal details.
-If Ernst asks for **diagnostics** (Settings > Save diagnostics puts a zip on your Desktop), send that zip
-to Ernst directly - do not post it here.
+If you are asked for **diagnostics** (Settings > Save diagnostics puts a zip on your Desktop), do not post
+that zip here - it holds your file names. Send it only the way you are told.
 
 ## Privacy
 
-The app keeps its logs on your own PC. It does not send your files, your file names or your logs anywhere.
-It goes online for two things only: to look up film and series titles it asks The Movie Database (TMDb), and
-once a day it asks this page whether a newer version exists (nothing about you or your files is sent).
+The app keeps its logs on your own PC and never sends your files. It goes online only to:
+
+- look up film and series titles on The Movie Database (TMDb) - with your own free key - and songs on MusicBrainz (covers from its Cover Art Archive);
+- recognise songs by their sound, if you link AcoustID in Settings (only a sound fingerprint and the song's length);
+- ask this page once a day whether a newer version exists (nothing about you or your files is sent);
+- send a short report after each look-up, **only if you say Yes** to "Help improve Media Organiser?" (names it
+  could not find, errors, counts and timings; paths only below the scanned folder; kept 90 days).
+  **See what is sent** shows a report first, and Settings > Configuration turns it off.
